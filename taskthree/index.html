@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Advanced CSS and JavaScript</h1>
+    </header>
+
+    <!-- Responsive Media Query Section -->
+    <section id="responsive">
+        <h2>Responsive Design Example</h2>
+        <p>Resize the window to see how the text and layout adjust with media queries.</p>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="quiz">
+        <h2>Interactive Quiz</h2>
+        <div id="quiz-container">
+            <p id="question"></p>
+            <div id="options"></div>
+            <button onclick="nextQuestion()">Next</button>
+            <p id="score"></p>
+        </div>
+    </section>
+
+    <!-- API Data Fetch Section -->
+    <section id="api-data">
+        <h2>Random Joke from API</h2>
+        <button onclick="fetchJoke()">Get Joke</button>
+        <p id="joke"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

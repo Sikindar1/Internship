@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Four Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Task Four: Combined HTML, CSS & JavaScript Projects</h1>
+        <nav>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#todo">To-Do List</a>
+            <a href="#products">Products</a>
+        </nav>
+    </header>
+
+    <!-- Personal Portfolio Section -->
+    <section id="portfolio">
+        <h2>Personal Portfolio</h2>
+        <p>Welcome to my portfolio website! Explore my projects and skills.</p>
+        <div class="portfolio-sections">
+            <div class="card">About Me</div>
+            <div class="card">Projects</div>
+            <div class="card">Contact</div>
+        </div>
+    </section>
+
+    <!-- To-Do List with Local Storage -->
+    <section id="todo">
+        <h2>To-Do List with Local Storage</h2>
+        <input type="text" id="task-input" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="task-list"></ul>
+    </section>
+
+    <!-- Product Listing with Filtering and Sorting -->
+    <section id="products">
+        <h2>Product Listing Page</h2>
+        <div>
+            <label for="filter">Filter by category:</label>
+            <select id="filter" onchange="filterProducts()">
+                <option value="all">All</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="books">Books</option>
+            </select>
+
+            <label for="sort">Sort by:</label>
+            <select id="sort" onchange="sortProducts()">
+                <option value="default">Default</option>
+                <option value="price">Price</option>
+                <option value="rating">Rating</option>
+            </select>
+        </div>
+        <div id="product-list"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
